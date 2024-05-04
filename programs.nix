@@ -3,6 +3,10 @@
 {
   programs = {
 
+    #kdeconnect = {
+      #enable = true;
+      #package = pkgs.plasma5Packages.kdeconnect-kde;
+    #};
     git = {
       enable = true;
       userName = "biscotty666";
@@ -32,7 +36,7 @@
 
     zellij = {
       enable = true;
-      enableZshIntegration = true;
+#      enableZshIntegration = true;
     };
 
     direnv = {

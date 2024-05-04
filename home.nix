@@ -15,7 +15,9 @@
     ./packages.nix
     ./programs.nix
     ./vim.nix
+#    ./kdec.nix
     ./kdeconnect.nix
+    ./fonts.nix
     #./neovim.nix
     # (import "${nix-nvim}")
   ];
@@ -61,6 +63,7 @@
   home.sessionVariables = {
     EDITOR = "vim";
     NIXPKGS_ALLOW_UNFREE = 1;
+    BARTIB_FILE="/home/biscotty/.local/bartib/activities.bartib";
   };
 
 

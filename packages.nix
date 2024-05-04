@@ -4,7 +4,16 @@
   nixpkgs.config.allowUnfree = true;
   home.packages = with pkgs; [
     thunderbird
+    bartib
+    chroma
+    ktimetracker
+    thefuck
+    catimg
     spotify
+    unzip
+    todoist
+    todoist-electron
+    tldr
     # gnome.gnome-tweaks
     flatpak
 #    quarto
@@ -32,10 +41,11 @@
     pandoc
     gh
     zoxide
+    kdePackages.kdeconnect-kde
     audacity
     distrobox
     obsidian
     bat
-    (pkgs.nerdfonts.override { fonts = [ "FantasqueSansMono" ]; })
+#    (pkgs.nerdfonts.override { fonts = [ "FantasqueSansMono" ]; })
   ];
 }
