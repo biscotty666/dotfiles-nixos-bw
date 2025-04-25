@@ -9,7 +9,6 @@
     brave
     libreoffice
     freetube
-    vlc
     firefox
     spotify
     discord
