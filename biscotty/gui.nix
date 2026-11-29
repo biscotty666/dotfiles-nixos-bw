@@ -11,7 +11,7 @@
     libreoffice-qt
     # kgeotag
     calibre
-    obsidian
+    # obsidian
     wike
     brave
     # slack
