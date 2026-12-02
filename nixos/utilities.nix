@@ -3,51 +3,31 @@
 {
 
   environment.systemPackages = with pkgs; [
-    aaxtomp3
-    # air-formatter
     age
     appimage-run
     ascii-image-converter
     atool
-    audible-cli
-    bartib
-    bat
     bluez
-    bottom
-    btop
     cachix
-    catimg
     ccl
-    chroma
     curl
     ddgr
     devenv
     distrobox
     dive
-    djvulibre
     dnsutils
     dropbox
     exiftool
-    fastfetch
-    fd
-    feh
-    ffmpeg
     ffmpegthumbnailer
-    flatpak
-    fzf
     gdu
     gephi
-    gh
     ghostscript
     git
     gocryptfs
     gv
     httpie-desktop
-    ihp-new
-    imagemagick
     inetutils
     jq
-    jujutsu
     kitty
     lazygit
     libarchive
@@ -56,27 +36,17 @@
     lsd
     mdcat
     mediainfo
-    mpv
-    mupdf
     neovim
     net-tools
     nethogs
-    nh
-    nix-output-monitor
-    nixfmt
-    odt2txt
     opentabletdriver
     p7zip
     pandoc
     pastel
     pcre2
     perl
-    pixcat
     podman
     podman-tui
-    poppler-utils
-    pycritty
-    qalculate-qt
     qemu
     quickemu
     restic
@@ -89,8 +59,6 @@
     stow
     surfraw
     tcpdump
-    tesseract
-    tldr
     ueberzugpp
     unrar
     unzip
@@ -109,7 +77,6 @@
     xlsx2csv
     xsel
     xwayland
-    zathura
     zoxide
   ];
 

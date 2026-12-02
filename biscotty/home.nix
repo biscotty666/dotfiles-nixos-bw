@@ -13,6 +13,7 @@
     ./gui.nix
     ./obs-studio.nix
     ./flatpak.nix
+    ./utilities.nix
     # inputs.niri.homeModules.config
   ];
 
