@@ -155,6 +155,17 @@
     sort_reverse = false
     sort_sensitive = false
 
+
+    [opener]
+    zathura = [
+      { run = 'zathura %s1', orphan = true, desc = "Zathura", for = "unix" }
+    ]
+
+    [open]
+    prepende_rules = [
+      { mime = "application/pdf", use = "zathura" }
+    ]
+
     [plugin]
 
     prepend_preloaders = [
