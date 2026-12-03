@@ -14,6 +14,7 @@
     fastfetch
     fd
     feh
+    flatpak
     ffmpegthumbnailer
     fzf
     gdu
