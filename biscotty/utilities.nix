@@ -1,6 +1,19 @@
 { pkgs, ... }:
 
 {
+  programs.gh = {
+    enable = true;
+    hosts = {
+      "github.com" = {
+        user = "biscotty666";
+        git_protocol = "ssh";
+      };
+    };
+    settings = {
+      git_protocol = "ssh";
+      prompt = "enabled";
+    };
+  };
 
   home.packages = with pkgs; [
     aaxtomp3
@@ -18,7 +31,6 @@
     ffmpegthumbnailer
     fzf
     gdu
-    gh
     git
     imagemagick
     internetarchive
