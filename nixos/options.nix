@@ -2,9 +2,9 @@
 
 {
   programs = {
-    kdeconnect = {
-      enable = true;
-    };
+    kdeconnect.enable = true;
+
+    tack.enable = true;
 
     direnv = {
       enable = true;
