@@ -38,7 +38,10 @@
     ./nixos/zsh.nix
   ];
 
-  boot.enableContainers = true;
+  boot = {
+    enableContainers = true;
+    tmp.cleanOnBoot = true;
+  };
   systemd.oomd.enableUserSlices = true;
   environment.localBinInPath = true;
   programs = {

@@ -7,12 +7,12 @@
     limine = {
       enable = true;
       style = {
-        wallpapers = [
-          pkgs.nixos-artwork.wallpapers.dracula.gnomeFilePath
-          pkgs.nixos-artwork.wallpapers.mosaic-blue.gnomeFilePath
-          pkgs.nixos-artwork.wallpapers.waterfall.gnomeFilePath
-          pkgs.nixos-artwork.wallpapers.watersplash.gnomeFilePath
-          pkgs.nixos-artwork.wallpapers.nineish-catppuccin-macchiato.gnomeFilePath
+        wallpapers = with pkgs; [
+          nixos-artwork.wallpapers.dracula.gnomeFilePath
+          nixos-artwork.wallpapers.mosaic-blue.gnomeFilePath
+          nixos-artwork.wallpapers.waterfall.gnomeFilePath
+          nixos-artwork.wallpapers.watersplash.gnomeFilePath
+          nixos-artwork.wallpapers.nineish-catppuccin-macchiato.gnomeFilePath
         ];
       };
 
