@@ -1,25 +1,27 @@
-{ inputs, config, ... }:
+{ config, ... }:
+
+let
+  pins = import ../.tack;
+in
 {
   imports = [
-    #inputs.sops-nix.nixosModules.sops
+    pins.sops-nix.nixosModules.sops
   ];
 
   sops = {
-    
-    defaultSopsFile = secrets/age/secrets.yaml;
+
+    defaultSopsFile = ../sops/secrets.yaml;
     validateSopsFiles = false;
 
     age = {
       sshKeyPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
-      keyFile = "secrets/age/keys.txt";
+      keyFile = "/var/lib/sops-nix/keys.txt";
       generateKey = true;
     };
 
-    # secrets = {
-    #   restic-password = {
-    #     owner = biscotty.name;
-    #   };
-    # };
+    secrets = {
+      biscotty-password = { };
+    };
 
   };
 }

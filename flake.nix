@@ -22,7 +22,7 @@
           ./configuration.nix
           pins.nix-flatpak.nixosModules.nix-flatpak
           pins.nix-index-database.nixosModules.default
-          # sops-nix.nixosModules.sops
+          pins.sops-nix.nixosModules.sops
           # niri-session-manager.nixosModules.niri-session-manager
         ];
       };
@@ -38,6 +38,7 @@
           # inputs.plasma-manager.homeModules.plasma-manager
           ./biscotty/home.nix
           pins.nix-flatpak.homeManagerModules.nix-flatpak
+          pins.sops-nix.homeManagerModules.sops
         ];
       };
     };

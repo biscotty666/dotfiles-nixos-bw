@@ -11,7 +11,7 @@
     # ./nixos/nushell.nix
     # ./nixos/osrm.nix
     # ./nixos/zen.nix
-    #./nixos/sops.nix
+    ./nixos/sops.nix
     # ./containers/database.nix
     ./nixos/bootloader.nix
     ./nixos/cachix.nix
@@ -31,6 +31,7 @@
     ./nixos/restic.nix
     ./nixos/spell.nix
     # ./nixos/steam.nix
+    ./nixos/msmtp.nix
     ./nixos/syncthing.nix
     ./nixos/typst.nix
     ./nixos/utilities.nix
