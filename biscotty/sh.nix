@@ -34,6 +34,7 @@ in
         NIXPKGS_ALLOW_BROKEN = 1;
         BARTIB_FILE = "${config.home.homeDirectory}/.local/bartib/activities.bartib";
         PATH = "$PATH:${config.home.homeDirectory}/.cargo/bin";
+        GITHUB_TOKEN = config.sops.secrets.github-password.path;
         BROWSER = "brave";
       };
       loginExtra = ''

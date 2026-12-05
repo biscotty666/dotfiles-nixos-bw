@@ -8,7 +8,7 @@
     }@inputs:
 
     let
-      nixpkgs = (import ./.tack).nixpkgs;
+      inherit (import ./.tack) nixpkgs;
       pins = import ./.tack;
       system = "x86_64-linux";
       pkgs = nixpkgs.legacyPackages.${system};
