@@ -15,6 +15,7 @@
     ./flatpak.nix
     ./utilities.nix
     # inputs.niri.homeModules.config
+    ./sops.nix
   ];
 
   home = {
