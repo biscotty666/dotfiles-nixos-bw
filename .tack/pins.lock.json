@@ -4,15 +4,16 @@
     "nix-flatpak": "github:gmodena/nix-flatpak/?ref=latest",
     "nix-index-database": "github:nix-community/nix-index-database",
     "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz",
+    "sops-nix": "github:Mic92/sops-nix",
     "yazi": "github:sxyazi/yazi"
   },
   "home-manager": {
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "782454e2b534532bf0dfbd23227cd9c98a7a7f28",
-    "narHash": "sha256-iWVYnOfaPAyAwOsmObU2mZxdvAm70yruQ+hnThl5syw=",
-    "lastModified": 1796309565,
+    "rev": "d1cf0f656eb69a0d2806b8ca8c58eeaabb71de7c",
+    "narHash": "sha256-glxniXYcE4w6t5i0SSfl2iRT1iNcT6n4J52KEZayFDA=",
+    "lastModified": 1796401240,
     "public": true
   },
   "nix-flatpak": {
@@ -39,6 +40,15 @@
     "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
     "narHash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4=",
     "lastModified": 1796087880
+  },
+  "sops-nix": {
+    "type": "github",
+    "owner": "Mic92",
+    "repo": "sops-nix",
+    "rev": "d797e27c9d03344ffafabb8552549441517b04df",
+    "narHash": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
+    "lastModified": 1796303628,
+    "public": true
   },
   "yazi": {
     "type": "github",

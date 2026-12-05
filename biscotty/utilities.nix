@@ -45,6 +45,7 @@
     poppler-utils
     pycritty
     qalculate-qt
+    sops
     tesseract
     tldr
     zathura
