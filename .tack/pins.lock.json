@@ -54,9 +54,9 @@
     "type": "github",
     "owner": "sxyazi",
     "repo": "yazi",
-    "rev": "7edd4cc24198dca17c6aae3562c106909e32943a",
-    "narHash": "sha256-B0lZXA34LtU5XfFpW4onrgrBeo+elSD57r2fEUuZUt0=",
-    "lastModified": 1796286825,
+    "rev": "555c65beccf0f81f922c3607d9beff9ecca279a2",
+    "narHash": "sha256-Xt5GvVBtEWWV9HDyMRjPz2eXqDmHZh5QgTUmaw6Vopw=",
+    "lastModified": 1796491321,
     "public": true
   }
 }
