@@ -28,15 +28,15 @@ in
       autosuggestion.enable = true;
       syntaxHighlighting.enable = true;
       shellAliases = myAliases;
-      sessionVariables = {
-        EDITOR = "nvim";
-        NIXPKGS_ALLOW_UNFREE = 1;
-        NIXPKGS_ALLOW_BROKEN = 1;
-        BARTIB_FILE = "${config.home.homeDirectory}/.local/bartib/activities.bartib";
-        PATH = "$PATH:${config.home.homeDirectory}/.cargo/bin";
-        GITHUB_TOKEN = config.sops.secrets.github-password.path;
-        BROWSER = "brave";
-      };
+      # sessionVariables = {
+      #   EDITOR = "nvim";
+      #   NIXPKGS_ALLOW_UNFREE = 1;
+      #   NIXPKGS_ALLOW_BROKEN = 1;
+      #   BARTIB_FILE = "${config.home.homeDirectory}/.local/bartib/activities.bartib";
+      #   PATH = "$PATH:${config.home.homeDirectory}/.cargo/bin";
+      #   GITHUB_TOKEN = config.sops.secrets.github-password.path;
+      #   BROWSER = "brave";
+      # };
       loginExtra = ''
         ${config.home.homeDirectory}/.local/bin/unlock-vaults.sh
       '';

@@ -37,6 +37,7 @@
     ./nixos/utilities.nix
     ./nixos/vm.nix
     ./nixos/zsh.nix
+    ./nixos/misc.nix
   ];
 
   boot = {
@@ -45,17 +46,17 @@
   };
   systemd.oomd.enableUserSlices = true;
   environment.localBinInPath = true;
-  programs = {
-    zsh.enable = true;
-    nix-ld = {
-      enable = true;
-      libraries = [ ];
-    };
-    appimage = {
-      enable = true;
-      binfmt = true;
-    };
-  };
+  # programs = {
+  #   # zsh.enable = true;
+  #   nix-ld = {
+  #     enable = true;
+  #     libraries = [ ];
+  #   };
+  #   appimage = {
+  #     enable = true;
+  #     binfmt = true;
+  #   };
+  # };
 
   documentation.dev.enable = true;
 
