@@ -6,38 +6,31 @@
 {
   imports = [
     ./hardware-configuration.nix
-    #    ./nixos/input.nix
-    # ./nixos/niri.nix
-    # ./nixos/nushell.nix
-    # ./nixos/osrm.nix
-    # ./nixos/zen.nix
-    ./nixos/sops.nix
     # ./containers/database.nix
+    # ./nixos/gnome.nix
+    # ./nixos/steam.nix
+    # ./nixos/zen.nix
     ./nixos/bootloader.nix
     ./nixos/cachix.nix
     ./nixos/dm.nix
     ./nixos/fonts.nix
-    # ./nixos/flatpak.nix
-    # ./nixos/gnome.nix
     ./nixos/kde.nix
     ./nixos/kindle.nix
     ./nixos/langs.nix
     ./nixos/lsp.nix
+    ./nixos/misc.nix
+    ./nixos/msmtp.nix
     ./nixos/neovim.nix
     ./nixos/nvidia.nix
-    # ./nixos/obs-studio.nix
     ./nixos/options.nix
-    # ./nixos/pihole.nix
     ./nixos/restic.nix
+    ./nixos/sops.nix
     ./nixos/spell.nix
-    # ./nixos/steam.nix
-    ./nixos/msmtp.nix
     ./nixos/syncthing.nix
     ./nixos/typst.nix
     ./nixos/utilities.nix
     ./nixos/vm.nix
     ./nixos/zsh.nix
-    ./nixos/misc.nix
   ];
 
   boot = {
@@ -46,17 +39,6 @@
   };
   systemd.oomd.enableUserSlices = true;
   environment.localBinInPath = true;
-  # programs = {
-  #   # zsh.enable = true;
-  #   nix-ld = {
-  #     enable = true;
-  #     libraries = [ ];
-  #   };
-  #   appimage = {
-  #     enable = true;
-  #     binfmt = true;
-  #   };
-  # };
 
   documentation.dev.enable = true;
 

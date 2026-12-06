@@ -5,7 +5,7 @@
 
 {
   imports = [
-    ./sh.nix
+    ./zsh.nix
     ./nvim-spell.nix
     # ./noctalia.nix
     # ./plasma.nix
