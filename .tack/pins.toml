@@ -11,7 +11,7 @@
 # all_follow maps input names at every depth to the top-level pin they follow
 # opt out per-input with exclude_follow, scope with flake: or tack:
 [all_follow]
-# nixpkgs = "nixpkgs"
+nixpkgs = "nixpkgs"
 # nixpkgs = ["nixpkgs-stable", "nixpkgs-unstable"]
 
 # recursively omit selected upstream inputs from every top-level pin
@@ -60,8 +60,8 @@
 [inputs.home-manager]
 url = "github:nix-community/home-manager/master"
 
-[inputs.home-manager.follows]
-nixpkgs = "nixpkgs"
+# [inputs.home-manager.follows]
+# nixpkgs = "nixpkgs"
 
 [inputs.nix-flatpak]
 url = "github:gmodena/nix-flatpak/?ref=latest"
@@ -69,8 +69,8 @@ url = "github:gmodena/nix-flatpak/?ref=latest"
 [inputs.nix-index-database]
 url = "github:nix-community/nix-index-database"
 
-[inputs.nix-index-database.follows]
-nixpkgs = "nixpkgs"
+# [inputs.nix-index-database.follows]
+# nixpkgs = "nixpkgs"
 
 [inputs.nixpkgs]
 url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
