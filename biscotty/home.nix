@@ -17,6 +17,7 @@
     ./utilities.nix
     # inputs.niri.homeModules.config
     ./sops.nix
+    ./zellij.nix
   ];
 
   home = {
