@@ -15,7 +15,7 @@ let
     gac = "git add . && git commit";
     ip = "ip -c";
     vi = "nvim";
-    nhc = "sudo nh clean all -v --nogcroots --keep 2 --keep-since 5d";
+    nhc = "sudo nh clean all -v --keep-one --keep 3";
     zen = "flatpak run app.zen_browser.zen";
   };
 in
