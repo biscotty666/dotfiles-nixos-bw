@@ -11,9 +11,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "f06f91ad43ac40f9919a32d671feff3777260870",
-    "narHash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs=",
-    "lastModified": 1796531898,
+    "rev": "b477e688fdb29844e805cc87dd2417875fbdb853",
+    "narHash": "sha256-oTnQZxyHhr3Gi29Qv6jkeM8pAI1H3qezzf3M7te2+pQ=",
+    "lastModified": 1796619730,
     "public": true
   },
   "nix-flatpak": {
@@ -45,9 +45,9 @@
     "type": "github",
     "owner": "Mic92",
     "repo": "sops-nix",
-    "rev": "d797e27c9d03344ffafabb8552549441517b04df",
-    "narHash": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
-    "lastModified": 1796303628,
+    "rev": "c60841d57ffe90c58b845298e873b63cca15afdd",
+    "narHash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=",
+    "lastModified": 1796436265,
     "public": true
   },
   "yazi": {
