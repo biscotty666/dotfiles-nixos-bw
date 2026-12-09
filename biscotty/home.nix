@@ -18,6 +18,7 @@
     # inputs.niri.homeModules.config
     ./sops.nix
     ./zellij.nix
+    ./R.nix
   ];
 
   home = {
