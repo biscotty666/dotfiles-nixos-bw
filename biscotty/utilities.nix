@@ -19,6 +19,7 @@
     aaxtomp3
     audible-cli
     bat
+    bitwarden-cli
     bottom
     btop
     catimg

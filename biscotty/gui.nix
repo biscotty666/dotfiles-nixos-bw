@@ -6,6 +6,7 @@
     vlc
     # thunderbird
     openshot-qt
+    bitwarden-desktop
     proton-vpn
     # geogebra6
     libreoffice-qt
