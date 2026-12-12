@@ -37,7 +37,7 @@
     EDITOR = "nvim";
     NIXPKGS_ALLOW_BROKEN = 1;
     PATH = "$PATH:${config.home.homeDirectory}/.cargo/bin";
-    GITHUB_TOKEN = config.sops.secrets.github-password.path;
+    # GITHUB_TOKEN = config.sops.secrets.github-password.path;
     BROWSER = "brave";
   };
 
