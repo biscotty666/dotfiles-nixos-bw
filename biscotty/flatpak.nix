@@ -5,6 +5,7 @@
       "app.zen_browser.zen"
       # "org.libreoffice.LibreOffice"
       "md.obsidian.Obsidian"
+      "org.kde.kdenlive"
       # "com.github.hugolabe.Wike"
       # "com.discordapp.Discord"
       # "com.brave.Browser"
