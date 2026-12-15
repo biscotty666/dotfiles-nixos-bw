@@ -7,6 +7,7 @@
     # thunderbird
     openshot-qt
     bitwarden-desktop
+    httpie-desktop
     proton-vpn
     # geogebra6
     libreoffice-qt

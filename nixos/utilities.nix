@@ -25,7 +25,7 @@
     git
     gocryptfs
     gv
-    httpie-desktop
+    httpie
     inetutils
     jq
     kitty
