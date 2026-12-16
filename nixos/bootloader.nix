@@ -1,6 +1,7 @@
 { pkgs, ... }:
 
 {
+  boot.resumeDevice = "/dev/disk/by-uuid/3c0a6425-6e82-46dd-8d1b-d87ef2c901f7";
   boot.loader = {
     systemd-boot.enable = false;
     efi.canTouchEfiVariables = true;

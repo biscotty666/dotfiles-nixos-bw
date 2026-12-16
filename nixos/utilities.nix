@@ -7,6 +7,8 @@
     appimage-run
     ascii-image-converter
     atool
+    bitwarden-desktop
+    bitwarden-cli
     bluez
     cachix
     ccl
