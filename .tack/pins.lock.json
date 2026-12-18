@@ -4,6 +4,7 @@
     "nix-flatpak": "github:gmodena/nix-flatpak/?ref=latest",
     "nix-index-database": "github:nix-community/nix-index-database",
     "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz",
+    "nixpkgs-kernel": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1107793.1d060086d60c/nixexprs.tar.xz",
     "sops-nix": "github:Mic92/sops-nix",
     "yazi": "github:sxyazi/yazi"
   },
@@ -40,6 +41,13 @@
     "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
     "lastModified": 1797460341
+  },
+  "nixpkgs-kernel": {
+    "type": "tarball",
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1107793.1d060086d60c/nixexprs.tar.xz",
+    "rev": "1d060086d60cb76a40cf37109f979d88a5bd6396",
+    "narHash": "sha256-iNjybNORi/2+shilhMlkNr01UHWKOHRGzQyIyvobs9o=",
+    "lastModified": 315532800
   },
   "sops-nix": {
     "type": "github",
