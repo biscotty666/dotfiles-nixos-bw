@@ -1,12 +1,13 @@
 { pkgs, ... }:
 
-let
-  pins = import ../.tack;
-  kernelPkgs = import pins.nixpkgs-kernel {
-    system = pkgs.stdenv.hostPlatform.system;
-    config.allowUnfree = true;
-  };
-in
+# let
+# pins = import ../.tack;
+# kernelPkgs = import pins.nixpkgs-kernel {
+#   system = pkgs.stdenv.hostPlatform.system;
+#   config.allowUnfree = true;
+# };
+# in
 {
-  boot.kernelPkgs = kernelPkgs.linuxPackages_7_2;
+  boot.kernelPackages = pkgs.linuxPackages_7_3;
+  # boot.kernelPackages = kernelPkgs.linuxPackages_7_2;
 }
