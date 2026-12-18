@@ -9,7 +9,7 @@
     libva-utils
   ];
 
-  boot.kernelPackages = pkgs.linuxPackages_7_3;
+  # boot.kernelPackages = pkgs.linuxPackages_7_2;
 
   services.xserver.videoDrivers = [ "nvidia" ];
   nix.settings.system-features = [ "cuda" ];

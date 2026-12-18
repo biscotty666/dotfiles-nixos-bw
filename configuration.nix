@@ -15,6 +15,7 @@
     ./nixos/dm.nix
     ./nixos/fonts.nix
     ./nixos/kde.nix
+    ./nixos/kernel.nix
     ./nixos/kindle.nix
     ./nixos/langs.nix
     ./nixos/lsp.nix
@@ -109,6 +110,8 @@
   security = {
     rtkit.enable = true;
     polkit.enable = true;
+    protectKernelImage = false;
+    lockKernelModules = false;
   };
   users.users.biscotty = {
     isNormalUser = true;
