@@ -28,7 +28,7 @@
     ./nixos/sops.nix
     ./nixos/spell.nix
     ./nixos/syncthing.nix
-    ./nixos/typst.nix
+    # ./nixos/typst.nix
     ./nixos/utilities.nix
     ./nixos/vm.nix
     ./nixos/zsh.nix

@@ -7,18 +7,16 @@
   imports = [
     ./zsh.nix
     ./nvim-spell.nix
-    # ./noctalia.nix
-    # ./plasma.nix
     ./scripts/scripts.nix
     ./yazi.nix
     ./gui.nix
     ./obs-studio.nix
     ./flatpak.nix
     ./utilities.nix
-    # inputs.niri.homeModules.config
     ./sops.nix
     ./zellij.nix
     ./R.nix
+    ./texpile.nix
   ];
 
   home = {
