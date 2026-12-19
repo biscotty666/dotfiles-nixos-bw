@@ -16,8 +16,7 @@ let
     ip = "ip -c";
     vi = "nvim";
     nhc = "sudo nh clean all -v --keep-one --keep 3";
-    tackup = "env -u GITHUB_TOKEN tack update";
-    tackcom = "git add .tack; git commit -m 'tack update;'";
+    tackup = "tack update; git add .tack; git commit -m 'tack update;'";
     zelrpi = "zellij attach https://192.168.4.30:8082/laptop --token b43505f5-bf14-435f-8130-640023016d70 --ca-cert ~/zellij-server.pem --remember";
     zen = "flatpak run app.zen_browser.zen";
   };
