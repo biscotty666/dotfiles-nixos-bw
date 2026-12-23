@@ -5,7 +5,7 @@
     ./plasma-config.nix
     ./themes/beautyline.nix
     ./themes/colorful-dark-aurora.nix
-    ./themes/accretion-disk.nix
+    ./themes/matrix-code.nix
   ];
 
   programs.plasma = {
@@ -20,7 +20,7 @@
       };
       splashScreen = {
         engine = "KSplashQML";
-        theme = "AccretionDisk";
+        theme = "MatrixCode";
       };
       # wallpaper = ../wallpaper.jpg;
     };
