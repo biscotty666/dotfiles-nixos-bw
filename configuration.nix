@@ -124,6 +124,17 @@
     ];
   };
 
+  users.users.tester = {
+    isNormalUser = true;
+    description = "Tester";
+    extraGroups = [
+      "networkmanager"
+      "wheel"
+      "input"
+      # "mlocate"
+    ];
+  };
+
   nixpkgs.config = {
     allowUnfree = true;
     allowBroken = true;
