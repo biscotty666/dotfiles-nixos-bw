@@ -17,6 +17,7 @@
     ./zellij.nix
     ./R.nix
     ./texpile.nix
+    ./plasma/plasma.nix
   ];
 
   home = {

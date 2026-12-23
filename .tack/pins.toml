@@ -78,5 +78,5 @@ url = "github:Mic92/sops-nix"
 [inputs.nixpkgs-kernel]
 url = "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1107793.1d060086d60c/nixexprs.tar.xz"
 
-[inputs.stylix]
-url = "github:nix-community/stylix"
+[inputs.plasma-manager]
+url = "github:nix-community/plasma-manager"

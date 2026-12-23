@@ -32,6 +32,7 @@
           ./biscotty/home.nix
           pins.nix-flatpak.homeManagerModules.nix-flatpak
           pins.sops-nix.homeManagerModules.sops
+          pins.plasma-manager.homeModules.plasma-manager
         ];
       };
     };
