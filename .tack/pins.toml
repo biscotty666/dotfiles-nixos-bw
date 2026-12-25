@@ -85,3 +85,7 @@ url = "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1107793.1d060086d
 
 [inputs.plasma-manager]
 url = "github:nix-community/plasma-manager"
+
+[inputs.nixpkgs-devenv]
+url = "github:NixOS/nixpkgs/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
+frozen = true
