@@ -13,7 +13,7 @@
 [all_follow]
 nixpkgs = "nixpkgs"
 home-manager = "home-manager"
-# nixpkgs = ["nixpkgs-stable", "nixpkgs-unstable"]
+nixpkgs-devenv = ["nixpkgs-23-11", "nixpkgs-regression"]
 
 # recursively omit selected upstream inputs from every top-level pin
 [omit_inputs]
