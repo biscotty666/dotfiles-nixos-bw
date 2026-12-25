@@ -1,8 +1,15 @@
 { pkgs, ... }:
 
+let
+  pins = import ../.tack;
+  pkgs-devenv = import pins.nixpkgs-devenv {
+    inherit (pkgs.stdenv.hostPlatform) system;
+  };
+in
 {
 
   environment.systemPackages = with pkgs; [
+    pkgs-devenv.devenv
     age
     appimage-run
     ascii-image-converter

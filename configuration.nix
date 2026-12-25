@@ -12,7 +12,6 @@
     # ./nixos/zen.nix
     ./nixos/bootloader.nix
     ./nixos/cachix.nix
-    ./nixos/devenv-patch.nix
     ./nixos/dm.nix
     ./nixos/fonts.nix
     ./nixos/kde.nix
