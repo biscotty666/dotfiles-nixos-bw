@@ -1,0 +1,14 @@
+diff --git a/pkgs/development/interpreters/python/cpython/default.nix b/pkgs/development/interpreters/python/cpython/default.nix
+index 3ddd9f6c484c09..2fb9abbc269aa4 100644
+--- a/pkgs/development/interpreters/python/cpython/default.nix
++++ b/pkgs/development/interpreters/python/cpython/default.nix
+@@ -841,6 +841,9 @@ stdenv.mkDerivation (finalAttrs: {
+         python-docs-theme
+       ];
+ 
++      # Workaround for https://github.com/NixOS/nixpkgs/issues/607229
++      preBuildSphinx = if (passthru.pythonAtLeast "3.14") then "ln -s Doc/tools tools" else null;
++
+       strictDeps = true;
+       __structuredAttrs = true;
+     };

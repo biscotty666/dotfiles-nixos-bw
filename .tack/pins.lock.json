@@ -41,7 +41,27 @@
     "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1151249.cdaea047fcab/nixexprs.tar.xz?lastModified=1798133650&rev=cdaea047fcab9e534ffff5011e32872ec500665d",
     "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
     "narHash": "sha256-ejmD5mC0S2N2E7mJDaY4AW9CZSJ1CThjysHPc/swVrg=",
-    "lastModified": 1798133650
+    "lastModified": 1798133650,
+    "patched": {
+      "path": "/nix/store/89c8h3ynlz7mnlf883jypavxfkv9vwrs-source",
+      "narHash": "sha256-nLplB/tCByLa6IBaYtkftJNjfpDu/PyxiJVYTYVmvtA=",
+      "lastModified": 1798133650,
+      "patches": [
+        {
+          "source": "https://patch-diff.githubusercontent.com/raw/NixOS/nixpkgs/pull/607275.diff",
+          "url": "https://patch-diff.githubusercontent.com/raw/NixOS/nixpkgs/pull/607275.diff",
+          "file": "patches/nixpkgs/607275.diff",
+          "sha256": "7fc4c5ad46289229477278b5d7a97fa013dde74e4f80c3311c704cbaeca8264f"
+        },
+        {
+          "source": "https://patch-diff.githubusercontent.com/raw/NixOS/nixpkgs/pull/607213.diff",
+          "url": "https://patch-diff.githubusercontent.com/raw/NixOS/nixpkgs/pull/607213.diff",
+          "file": "patches/nixpkgs/607213.diff",
+          "sha256": "47399141d6c50c1f71d1f4dd8415552be350b0c430e8d47bc08c6d1345a1cb44"
+        }
+      ],
+      "diff": "7c14c6847b102e693a7999e48698f964e805f1a8a9f2275cd2eb385822fb3d74"
+    }
   },
   "nixpkgs-kernel": {
     "type": "tarball",

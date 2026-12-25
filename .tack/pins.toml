@@ -69,6 +69,10 @@ url = "github:nix-community/nix-index-database"
 
 [inputs.nixpkgs]
 url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz"
+patches = [
+  "https://patch-diff.githubusercontent.com/raw/NixOS/nixpkgs/pull/607275.diff",
+  "https://patch-diff.githubusercontent.com/raw/NixOS/nixpkgs/pull/607213.diff"
+]
 
 [inputs.yazi]
 url = "github:sxyazi/yazi"

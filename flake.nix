@@ -17,7 +17,7 @@
       packages.${system}.default = self.nixosConfigurations.nixos.config.system.build.toplevel;
       nixosConfigurations."nixos" = nixpkgs.lib.nixosSystem {
         inherit system;
-        specialArgs = { inherit inputs; };
+        specialArgs = { inherit pins; };
         modules = [
           ./configuration.nix
           pins.nix-flatpak.nixosModules.nix-flatpak
