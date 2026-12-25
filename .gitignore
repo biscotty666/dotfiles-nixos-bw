@@ -1,5 +1,6 @@
 nvim/.gitignore
 sops/.sops.yaml
+result
 hardware-configuration.nix
 nohup.out
 old
