@@ -40,7 +40,7 @@
       mpv
       mupdf
       nh
-      nix-output-monitor
+      rom
       nixfmt
       odt2txt
       pixcat
