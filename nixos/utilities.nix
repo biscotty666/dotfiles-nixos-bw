@@ -14,7 +14,6 @@
     ccl
     curl
     ddgr
-    devenv
     distrobox
     dive
     dnsutils
