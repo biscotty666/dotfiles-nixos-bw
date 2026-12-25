@@ -1,5 +1,6 @@
 {
   "$declared": {
+    "determinate": "https://flakehub.com/f/DeterminateSystems/determinate/*",
     "home-manager": "github:nix-community/home-manager/master",
     "nix-flatpak": "github:gmodena/nix-flatpak/?ref=latest",
     "nix-index-database": "github:nix-community/nix-index-database",
@@ -9,6 +10,12 @@
     "plasma-manager": "github:nix-community/plasma-manager",
     "sops-nix": "github:Mic92/sops-nix",
     "yazi": "github:sxyazi/yazi"
+  },
+  "determinate": {
+    "type": "tarball",
+    "url": "https://api.flakehub.com/f/pinned/DeterminateSystems/determinate/3.26.0/01a2a4c9-e20e-70a0-b12e-fbe202d3d841/source.tar.gz?rev=0708f5aebb7de7751ac1b4af184a103d086bf3d0&revCount=462",
+    "narHash": "sha256-vHqby6typV06rd1tQu1dqCdygAdj4pWCUo8E2Ta5hU0=",
+    "lastModified": 1798061025
   },
   "home-manager": {
     "type": "github",

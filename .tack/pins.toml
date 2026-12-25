@@ -89,3 +89,7 @@ url = "github:nix-community/plasma-manager"
 [inputs.nixpkgs-devenv]
 url = "github:NixOS/nixpkgs/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6"
 frozen = true
+
+[inputs.determinate]
+url = "https://flakehub.com/f/DeterminateSystems/determinate/*"
+exclude_follow = ["nixpkgs"]

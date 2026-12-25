@@ -23,6 +23,7 @@
           pins.nix-flatpak.nixosModules.nix-flatpak
           pins.nix-index-database.nixosModules.default
           pins.sops-nix.nixosModules.sops
+          pins.determinate.nixosModules.default
         ];
       };
       homeConfigurations."biscotty" = pins.home-manager.lib.homeManagerConfiguration {
