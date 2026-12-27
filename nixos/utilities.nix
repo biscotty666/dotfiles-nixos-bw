@@ -2,14 +2,14 @@
 
 let
   pins = import ../.tack;
-  pkgs-devenv = import pins.nixpkgs-devenv {
+  pkgs-23b = import pins.nixpkgs-23b {
     inherit (pkgs.stdenv.hostPlatform) system;
   };
 in
 {
 
   environment.systemPackages = builtins.attrValues {
-    inherit (pkgs-devenv) devenv;
+    inherit (pkgs-23b) devenv;
     inherit (pkgs)
       age
       appimage-run
