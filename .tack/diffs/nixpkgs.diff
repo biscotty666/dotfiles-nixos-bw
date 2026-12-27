@@ -11,16 +11,3 @@ diff --git a/pkgs/by-name/pr/proton-vpn/linux.nix b/pkgs/by-name/pr/proton-vpn/l
    passthru.updateScript = nix-update-script { };
  
    meta = meta // {
-diff --git a/pkgs/development/interpreters/python/cpython/default.nix b/pkgs/development/interpreters/python/cpython/default.nix
---- a/pkgs/development/interpreters/python/cpython/default.nix
-+++ b/pkgs/development/interpreters/python/cpython/default.nix
-@@ -841,6 +841,9 @@
-         python-docs-theme
-       ];
- 
-+      # Workaround for https://github.com/NixOS/nixpkgs/issues/607229
-+      preBuildSphinx = if (passthru.pythonAtLeast "3.14") then "ln -s Doc/tools tools" else null;
-+
-       strictDeps = true;
-       __structuredAttrs = true;
-     };
