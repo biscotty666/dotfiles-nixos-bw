@@ -11,6 +11,7 @@
     proton-vpn
     # geogebra6
     libreoffice-qt
+    onlyoffice-desktopeditors
     # kgeotag
     calibre
     # obsidian
