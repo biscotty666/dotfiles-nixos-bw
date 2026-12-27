@@ -21,6 +21,7 @@ let
     nhhs = "nh home switch $HOME/.dotfiles";
     nhohs = "nh os switch $HOME/.dotfiles && nh home switch $HOME/.dotfiles";
     rh = "runhaskell";
+    romd = "rom develop -- -c true && nix-direnv-reload";
     tl = "tack look";
     tup = "tack update; git add .tack; git commit -m 'tack update;'";
     vi = "nvim";
