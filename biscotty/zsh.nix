@@ -13,6 +13,7 @@ let
     cbc = "xsel --clipboard --input";
     cbp = "xsel --clipboard --output";
     gac = "git add . && git commit";
+    gwip = "git commit -m 'WIP;'";
     ip = "ip -c";
     vi = "nvim";
     nhc = "sudo nh clean all -v --keep-one --keep 3";
