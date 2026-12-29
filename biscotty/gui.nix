@@ -9,12 +9,12 @@ in
 {
   nixpkgs.config.allowUnfree = true;
   home.packages = builtins.attrValues {
-    inherit (pkgs-23b) libreoffice-qt;
+    # inherit (pkgs-23b) libreoffice-qt;
     inherit (pkgs)
       vlc
       httpie-desktop
       proton-vpn
-      # libreoffice-qt
+      libreoffice-qt
       onlyoffice-desktopeditors
       calibre
       wike
