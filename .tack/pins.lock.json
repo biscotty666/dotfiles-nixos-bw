@@ -5,7 +5,6 @@
     "nix-flatpak": "github:gmodena/nix-flatpak/?ref=latest",
     "nix-index-database": "github:nix-community/nix-index-database",
     "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz",
-    "nixpkgs-23b": "github:NixOS/nixpkgs/23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "nixpkgs-kernel": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1107793.1d060086d60c/nixexprs.tar.xz",
     "plasma-manager": "github:nix-community/plasma-manager",
     "sops-nix": "github:Mic92/sops-nix",
@@ -50,15 +49,6 @@
     "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
     "narHash": "sha256-R8a1KR9nCLLKNBob20JM3KihzL5r6rT0UgBOqxfIKhw=",
     "lastModified": 1798465808
-  },
-  "nixpkgs-23b": {
-    "type": "github",
-    "owner": "NixOS",
-    "repo": "nixpkgs",
-    "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-    "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
-    "lastModified": 1797460341,
-    "public": true
   },
   "nixpkgs-devenv": {
     "type": "github",

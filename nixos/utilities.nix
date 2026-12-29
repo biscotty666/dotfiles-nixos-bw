@@ -1,15 +1,8 @@
 { pkgs, ... }:
 
-let
-  pins = import ../.tack;
-  pkgs-23b = import pins.nixpkgs-23b {
-    inherit (pkgs.stdenv.hostPlatform) system;
-  };
-in
 {
 
   environment.systemPackages = builtins.attrValues {
-    inherit (pkgs-23b) devenv;
     inherit (pkgs)
       age
       appimage-run
@@ -22,7 +15,7 @@ in
       ccl
       curl
       ddgr
-      # devenv
+      devenv
       distrobox
       dive
       dnsutils
