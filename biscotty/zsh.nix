@@ -13,6 +13,7 @@ let
     lal = "lsd -la --header";
     ll = "lsd -l --header";
     ls = "lsd";
+    mkdir = "mcd";
     nhc = "sudo nh clean all -v --keep-one --keep 3";
     nhob = "nh os build $HOME/.dotfiles";
     nhhb = "nh home build $HOME/.dotfiles";
@@ -41,6 +42,11 @@ in
       shellAliases = myAliases;
       loginExtra = ''
         ${config.home.homeDirectory}/.local/bin/unlock-vaults.sh
+      '';
+      initContent = ''
+        mcd() {
+          mkdir -p -- "$@" && cd -- "$_"
+        }
       '';
       plugins = [
         {
