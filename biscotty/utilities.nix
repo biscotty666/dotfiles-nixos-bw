@@ -1,5 +1,11 @@
 { pkgs, ... }:
 
+let
+  pins = import ../.tack;
+  pkgs-pre = import pins.nixpkgs-pre {
+    inherit (pkgs.stdenv.hostPlatform) system;
+  };
+in
 {
   programs.gh = {
     enable = true;
@@ -16,8 +22,9 @@
   };
 
   home.packages = builtins.attrValues {
+    inherit (pkgs-pre) aaxtomp3;
     inherit (pkgs)
-      aaxtomp3
+      # aaxtomp3
       audible-cli
       bat
       # bitwarden-cli

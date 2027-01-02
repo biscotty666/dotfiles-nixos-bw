@@ -1,8 +1,14 @@
 { pkgs, ... }:
-
+let
+  pins = import ../.tack;
+  pkgs-pre = import pins.nixpkgs-pre {
+    inherit (pkgs.stdenv.hostPlatform) system;
+  };
+in
 {
 
   environment.systemPackages = builtins.attrValues {
+    inherit (pkgs-pre) mediainfo;
     inherit (pkgs)
       age
       appimage-run
@@ -37,7 +43,7 @@
       librsvg
       lsd
       mdcat
-      mediainfo
+      # mediainfo
       neovim
       net-tools
       nethogs
