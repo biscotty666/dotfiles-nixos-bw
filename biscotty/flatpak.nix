@@ -6,6 +6,7 @@
       "md.obsidian.Obsidian"
       "org.kde.kdenlive"
       "eu.betterbird.Betterbird"
+      "org.geogebra.GeoGebra"
     ];
     update = {
       onActivation = true;
