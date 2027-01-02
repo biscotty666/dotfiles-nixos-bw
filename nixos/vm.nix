@@ -28,6 +28,10 @@
         # ovmf.enable = true;
         # ovmf.packages = [ pkgs.OVMFFull.fd ];
       };
+      nss = {
+        enable = true;
+        enableGuest = true;
+      };
     };
     spiceUSBRedirection.enable = true;
   };
